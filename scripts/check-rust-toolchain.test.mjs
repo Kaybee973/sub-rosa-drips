@@ -45,7 +45,7 @@ describe("check-rust-toolchain", () => {
   it("extracts toolchain versions from workflow YAML content", () => {
     const fakeFiles = {
       "contract.yml":
-        'steps:\n  - uses: dtolnay/rust-toolchain@1.85.0\n    with:\n      toolchain: "1.85.0"\n',
+        'steps:\n  - uses: dtolnay/rust-toolchain@1.88.0\n    with:\n      toolchain: "1.88.0"\n',
     };
     const entries = findWorkflowRustToolchains(
       "/workflows",
@@ -56,7 +56,7 @@ describe("check-rust-toolchain", () => {
       () => Object.keys(fakeFiles),
     );
     assert.deepEqual(entries, [
-      { file: "contract.yml", refVersion: "1.85.0", toolchain: "1.85.0" },
+      { file: "contract.yml", refVersion: "1.88.0", toolchain: "1.88.0" },
     ]);
   });
 });

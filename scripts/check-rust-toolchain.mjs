@@ -13,7 +13,7 @@ import { createLogger } from "../packages/logging/src/index.cjs";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const logger = createLogger("scripts.check-rust-toolchain");
 
-export const PINNED_RUST_VERSION = "1.85.0";
+export const PINNED_RUST_VERSION = "1.88.0";
 export const CONTRACT_WORKFLOWS = ["contract.yml", "bindings-check.yml"];
 
 /**
